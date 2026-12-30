@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — RoyaltyForge</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; line-height: 1.6; color: #1f2328; }
+  .sub { color: #59636e; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { border: 1px solid #d1d9e0; padding: 6px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
+  footer { margin-top: 48px; color: #59636e; font-size: 14px; }
+  a { color: #0969da; }
+</style>
+</head>
+<body>
+<p><a href="index.html">← RoyaltyForge</a></p>
+<h1>Privacy Policy</h1>
+<p class="sub">개인정보처리방침 · Effective 2026-12-30</p>
+
+<h2>1. Who this applies to</h2>
+<p>RoyaltyForge is a private program that RoyaltyForge Studio runs on its own computer for its own use.
+Only the owner can sign in; every other Google account is refused. The only person whose Google data RoyaltyForge
+handles is therefore the owner. This policy describes exactly what it does with that data.</p>
+
+<h2>2. Google data RoyaltyForge accesses</h2>
+<table>
+  <tr><th>Google permission</th><th>What is accessed</th><th>Why</th></tr>
+  <tr><td>Google Sign-In (email)</td><td>The owner's Google account email and account id</td><td>To check that the person signing in is the owner. Other accounts are signed out immediately.</td></tr>
+  <tr><td>Google Drive — <code>drive.file</code></td><td>Only files and folders RoyaltyForge created itself, in a "RoyaltyForge" folder. It cannot see any other Drive file.</td><td>Backup copies of the owner's own media, packages and records, and a history spreadsheet of the owner's own records.</td></tr>
+  <tr><td>YouTube — <code>youtube.upload</code></td><td>Upload access to the owner's own channel</td><td>To upload videos the owner has approved, one by one, to the owner's own channel.</td></tr>
+  <tr><td>YouTube — <code>youtube.readonly</code></td><td>The owner's channel id and name; the status and view, like and comment counts of videos RoyaltyForge uploaded</td><td>To confirm the right channel is connected and to show the owner how the owner's own videos perform.</td></tr>
+</table>
+<p>RoyaltyForge uses YouTube API Services. By using it, its user agrees to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the
+<a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+
+<h2>3. How the data is stored</h2>
+<ul>
+  <li><strong>Access keys.</strong> The YouTube access key is stored encrypted (AES-256-GCM) on the owner's own computer.
+      The Google Drive access key is stored in an encrypted secret store of the owner's private database (Supabase Vault).
+      The sign-in session is kept in the Windows Credential Manager of the owner's computer.</li>
+  <li><strong>YouTube data.</strong> The channel id and name, the ids and links of uploaded videos, and their view, like and
+      comment counts are saved in the owner's own records on the owner's computer, and copied to the owner's private database
+      (Supabase) and the owner's own Google Drive so the owner's two computers share the same records.</li>
+  <li><strong>Refresh.</strong> While YouTube is connected, view, like and comment counts are re-read about every 12 hours and each
+      reading replaces the previous one; the channel name is re-read whenever the connection is checked.</li>
+  <li><strong>Cookies.</strong> RoyaltyForge sets one cookie, a sign-in session cookie on the owner's own computer
+      (<code>127.0.0.1</code>). It uses no analytics, advertising or tracking cookies, and this website sets no cookies.
+      This website is hosted on GitHub Pages, which logs visitors' IP addresses for security purposes.</li>
+</ul>
+
+<h2>4. Who the data is shared with</h2>
+<ul>
+  <li><strong>No Google data goes to AI services.</strong> RoyaltyForge uses third-party AI services to help the owner plan
+      new content, but it sends them no data obtained from Google APIs: no YouTube data (no view, like or comment counts,
+      video ids or links, or channel name), no Google Drive content and no Google account email or name.</li>
+  <li><strong>Infrastructure the owner uses.</strong> Supabase (the owner's private database) and the owner's own
+      Google Drive hold the copies described above.</li>
+  <li>Google user data is <strong>not sold</strong>, not used for advertising, not used for credit or lending decisions,
+      and not shared with anyone else. Google user data is not used to develop, improve or train AI or machine learning models.</li>
+</ul>
+<p>RoyaltyForge's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>5. Retention and deletion</h2>
+<ul>
+  <li>Records are kept while the owner uses RoyaltyForge.</li>
+  <li><strong>Disconnecting YouTube</strong> in RoyaltyForge immediately revokes RoyaltyForge's access at Google, deletes the
+      stored YouTube access key, and deletes the stored YouTube data: video ids and links, the channel id and name, and the
+      view, like and comment counts. Only the fact that an asset was posted to YouTube, and when, is kept, so the same asset
+      is never posted twice.</li>
+  <li><strong>Data that is not refreshed is deleted.</strong> Stored YouTube data that has not been refreshed for 30 days —
+      for example because access was revoked on Google's page (below) — is deleted automatically in the same way.</li>
+  <li>The Google Drive access key stays in the encrypted store so that backups keep working; revoking access on Google's
+      page stops it from working.</li>
+  <li>Deleting data from RoyaltyForge does not delete videos from YouTube; those are managed on YouTube itself.</li>
+  <li>Files RoyaltyForge created in Google Drive stay in the owner's Drive until the owner deletes them there.</li>
+</ul>
+
+<h2>6. How to revoke access</h2>
+<p>Access can be revoked at any time on the Google security settings page:
+<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
+YouTube can also be disconnected inside RoyaltyForge.</p>
+
+<h2>7. Changes and contact</h2>
+<p>This policy may be updated on this page; the effective date above shows the latest version.
+Questions or complaints: <a href="mailto:royaltyforge-studio@googlegroups.com">royaltyforge-studio@googlegroups.com</a></p>
+
+<hr>
+<h2>요약 (Korean summary)</h2>
+<ul>
+  <li>RoyaltyForge는 소유자 본인만 사용하는 개인 프로그램이며, 처리하는 Google 데이터는 소유자 본인의 데이터뿐입니다.</li>
+  <li>Google 로그인(본인 확인), Google Drive(프로그램이 직접 만든 파일만, 백업용), YouTube(승인한 영상 업로드, 본인 채널 정보와 영상 조회수·좋아요·댓글 수 확인)를 사용합니다.</li>
+  <li>인증 키는 암호화하여 저장하며, 기록은 소유자의 컴퓨터, 비공개 데이터베이스(Supabase), 본인 Google Drive에 보관됩니다.</li>
+  <li>콘텐츠 기획에 외부 AI 서비스를 사용하지만, Google API로 받은 데이터(YouTube 조회수·좋아요·댓글 수, 영상 ID·링크, 채널 이름, Drive 내용, Google 계정 이메일·이름)는 보내지 않습니다.</li>
+  <li>데이터를 판매하거나 광고에 사용하지 않습니다.</li>
+  <li>YouTube 연결 해제 시 Google 권한을 즉시 폐기하고, 저장된 인증 키와 YouTube 데이터(영상 ID·링크, 채널 정보, 조회수·좋아요·댓글 수)를 즉시 삭제합니다. 중복 게시 방지를 위해 게시 사실과 날짜만 남깁니다.</li>
+  <li>30일 동안 갱신되지 않은 YouTube 데이터(예: Google 페이지에서 권한을 해제한 경우)는 자동으로 삭제됩니다.</li>
+  <li>권한 해제: <a href="https://security.google.com/settings/security/permissions">Google 보안 설정 페이지</a></li>
+</ul>
+
+<footer>© 2026 RoyaltyForge Studio</footer>
+</body>
+</html>
